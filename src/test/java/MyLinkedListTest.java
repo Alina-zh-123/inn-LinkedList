@@ -1,4 +1,4 @@
-import com.zhilyuk.user.entity.MyLinkedList;
+import com.zhilyuk.entity.MyLinkedList;
 import org.junit.jupiter.api.Test;
 
 import static org.junit.jupiter.api.Assertions.*;

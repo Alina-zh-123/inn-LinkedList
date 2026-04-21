@@ -1,4 +1,4 @@
-package com.zhilyuk.user.entity;
+package com.zhilyuk.entity;
 import org.apache.logging.log4j.LogManager;
 import org.apache.logging.log4j.Logger;
 
